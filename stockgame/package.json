@@ -1,0 +1,12 @@
+{
+  "name": "stockgame",
+  "version": "1.0.0",
+  "private": true,
+  "description": "腕上炒股 - Xiaomi Smart Band 11 quick app",
+  "scripts": {
+    "build": "aiot build"
+  },
+  "devDependencies": {
+    "aiot-toolkit": "^2.0.5"
+  }
+}
