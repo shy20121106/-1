@@ -9,7 +9,7 @@ jobs:
         with:
           node-version: 18
       - run: npm install -g aiot-toolkit
-      - run: aiot build
+      - run: aiot release
         working-directory: stockgame
       - uses: actions/upload-artifact@v4
         with:
